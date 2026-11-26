@@ -1,0 +1,61 @@
+<svg viewBox="0 0 480 214" role="img" aria-labelledby="audit-ledger-title audit-ledger-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="audit-ledger-title">An audit trail as a ledger</title>
+  <desc id="audit-ledger-desc">A table with columns for who, what, when, old value and new value, and six rows of abstract entries.</desc>
+<style>
+  .art-bg{fill:#f3f4f2}.art-paper{fill:#ffffff}.art-line{stroke:#dadddb;fill:none}
+  .art-line-strong{stroke:#66707b;fill:none}.art-rule{stroke:#dadddb}.art-bar{fill:#dadddb}
+  .art-bar-2{fill:#e9ebe8}.art-bar-dark{fill:#66707b}.art-ink{fill:#131a21}.art-accent{fill:#0e6b60}
+  .art-accent-soft{fill:#e3f1ee}.art-accent-line{stroke:#0e6b60;fill:none}
+  .art-label{font-family:"Schibsted Grotesk",Helvetica,Arial,sans-serif;font-size:11px;fill:#66707b}
+  .art-label-strong{fill:#131a21;font-weight:600}
+  .art-serif{font-family:Newsreader,Georgia,serif;fill:#131a21}
+</style>
+  <line x1="0" y1="26" x2="480" y2="26" class="art-rule" stroke-width="1" style="stroke:var(--ink,#131a21)"/>
+  <text x="16" y="18" class="art-label art-label-strong" font-size="13">who</text>
+  <text x="96" y="18" class="art-label art-label-strong" font-size="13">what</text>
+  <text x="214" y="18" class="art-label art-label-strong" font-size="13">when</text>
+  <text x="304" y="18" class="art-label art-label-strong" font-size="13">old value</text>
+  <text x="392" y="18" class="art-label art-label-strong" font-size="13">new value</text>
+  <rect x="16" y="42" width="40" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="42" width="70" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="42" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="42" width="40" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 45 L380 45 M376 42 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="42" width="52" height="6" rx="3.0" class="art-accent"/>
+  <line x1="0" y1="58" x2="480" y2="58" class="art-rule" stroke-width="1" opacity="0.8"/>
+  <rect x="16" y="70" width="49" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="70" width="83" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="70" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="70" width="51" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 73 L380 73 M376 70 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="70" width="69" height="6" rx="3.0" class="art-bar-dark"/>
+  <line x1="0" y1="86" x2="480" y2="86" class="art-rule" stroke-width="1" opacity="0.8"/>
+  <rect x="16" y="98" width="58" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="98" width="96" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="98" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="98" width="40" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 101 L380 101 M376 98 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="98" width="56" height="6" rx="3.0" class="art-bar-dark"/>
+  <line x1="0" y1="114" x2="480" y2="114" class="art-rule" stroke-width="1" opacity="0.8"/>
+  <rect x="16" y="126" width="47" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="126" width="79" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="126" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="126" width="51" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 129 L380 129 M376 126 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="126" width="73" height="6" rx="3.0" class="art-bar-dark"/>
+  <line x1="0" y1="142" x2="480" y2="142" class="art-rule" stroke-width="1" opacity="0.8"/>
+  <rect x="16" y="154" width="56" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="154" width="92" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="154" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="154" width="40" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 157 L380 157 M376 154 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="154" width="60" height="6" rx="3.0" class="art-bar-dark"/>
+  <line x1="0" y1="170" x2="480" y2="170" class="art-rule" stroke-width="1" opacity="0.8"/>
+  <rect x="16" y="182" width="45" height="6" rx="3.0" class="art-bar-dark"/>
+  <rect x="96" y="182" width="75" height="6" rx="3.0" class="art-bar"/>
+  <rect x="214" y="182" width="56" height="6" rx="3.0" class="art-bar"/>
+  <rect x="304" y="182" width="51" height="6" rx="3.0" class="art-bar"/>
+  <path d="M370 185 L380 185 M376 182 l4 3 l-4 3" class="art-line-strong" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="182" width="77" height="6" rx="3.0" class="art-bar-dark"/>
+  <line x1="0" y1="198" x2="480" y2="198" class="art-rule" stroke-width="1" opacity="0.8"/>
+</svg>

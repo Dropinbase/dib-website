@@ -1,0 +1,57 @@
+<svg viewBox="0 0 300 180" role="img" aria-labelledby="flow-database-title flow-database-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flow-database-title">An existing relational database</title>
+  <desc id="flow-database-desc">Three tables with columns, joined by relationship lines.</desc>
+<style>
+  .art-bg{fill:#f3f4f2}.art-paper{fill:#ffffff}.art-line{stroke:#dadddb;fill:none}
+  .art-line-strong{stroke:#66707b;fill:none}.art-rule{stroke:#dadddb}.art-bar{fill:#dadddb}
+  .art-bar-2{fill:#e9ebe8}.art-bar-dark{fill:#66707b}.art-ink{fill:#131a21}.art-accent{fill:#0e6b60}
+  .art-accent-soft{fill:#e3f1ee}.art-accent-line{stroke:#0e6b60;fill:none}
+  .art-label{font-family:"Schibsted Grotesk",Helvetica,Arial,sans-serif;font-size:11px;fill:#66707b}
+  .art-label-strong{fill:#131a21;font-weight:600}
+  .art-serif{font-family:Newsreader,Georgia,serif;fill:#131a21}
+</style>
+  <rect x="18.5" y="22.5" width="107" height="70" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="18.5" y="22.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="18.5" y="30" width="107" height="7" class="art-bg"/>
+  <line x1="18" y1="37" x2="126" y2="37" class="art-rule" stroke-width="1"/>
+  <rect x="26" y="27" width="40" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="29" cy="44.5" r="1.5" class="art-accent"/>
+  <rect x="35" y="42" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="57.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="55" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="70.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="68" width="42" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="83.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="81" width="49" height="5" rx="2.5" class="art-bar"/>
+  <rect x="176.5" y="36.5" width="107" height="57" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="176.5" y="36.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="176.5" y="44" width="107" height="7" class="art-bg"/>
+  <line x1="176" y1="51" x2="284" y2="51" class="art-rule" stroke-width="1"/>
+  <rect x="184" y="41" width="34" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="187" cy="58.5" r="1.5" class="art-accent"/>
+  <rect x="193" y="56" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="187" cy="71.5" r="1.5" class="art-bar-dark"/>
+  <rect x="193" y="69" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="187" cy="84.5" r="1.5" class="art-bar-dark"/>
+  <rect x="193" y="82" width="42" height="5" rx="2.5" class="art-bar"/>
+  <rect x="96.5" y="112.5" width="107" height="57" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="96.5" y="112.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="96.5" y="120" width="107" height="7" class="art-bg"/>
+  <line x1="96" y1="127" x2="204" y2="127" class="art-rule" stroke-width="1"/>
+  <rect x="104" y="117" width="46" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="107" cy="134.5" r="1.5" class="art-accent"/>
+  <rect x="113" y="132" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="107" cy="147.5" r="1.5" class="art-bar-dark"/>
+  <rect x="113" y="145" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="107" cy="160.5" r="1.5" class="art-bar-dark"/>
+  <rect x="113" y="158" width="42" height="5" rx="2.5" class="art-bar"/>
+  <path d="M126 40 C 150 40, 150 54, 176 54" class="art-line-strong" stroke-width="1"/>
+  <path d="M72 96 C 72 110, 86 128, 96 128" class="art-line-strong" stroke-width="1"/>
+  <path d="M230 95 C 230 112, 214 128, 204 128" class="art-line-strong" stroke-width="1"/>
+  <circle cx="126" cy="40" r="2.2" class="art-bar-dark"/>
+  <circle cx="72" cy="96" r="2.2" class="art-bar-dark"/>
+  <circle cx="230" cy="95" r="2.2" class="art-bar-dark"/>
+  <path d="M170 50 L176 54 L170 58" class="art-line-strong" stroke-width="1"/>
+  <path d="M102 124 L96 128 L102 132" class="art-line-strong" stroke-width="1"/>
+  <path d="M198 124 L204 128 L198 132" class="art-line-strong" stroke-width="1"/>
+</svg>

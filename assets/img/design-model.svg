@@ -1,0 +1,72 @@
+<svg viewBox="0 0 500 392" role="img" aria-labelledby="design-model-title design-model-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="design-model-title">The design model: five layers resolving into an application</title>
+  <desc id="design-model-desc">Five stacked planes labelled fields and relationships, defaults and validation, events, permissions and layout, with a small application window above them.</desc>
+<style>
+  .art-bg{fill:#f3f4f2}.art-paper{fill:#ffffff}.art-line{stroke:#dadddb;fill:none}
+  .art-line-strong{stroke:#66707b;fill:none}.art-rule{stroke:#dadddb}.art-bar{fill:#dadddb}
+  .art-bar-2{fill:#e9ebe8}.art-bar-dark{fill:#66707b}.art-ink{fill:#131a21}.art-accent{fill:#0e6b60}
+  .art-accent-soft{fill:#e3f1ee}.art-accent-line{stroke:#0e6b60;fill:none}
+  .art-label{font-family:"Schibsted Grotesk",Helvetica,Arial,sans-serif;font-size:11px;fill:#66707b}
+  .art-label-strong{fill:#131a21;font-weight:600}
+  .art-serif{font-family:Newsreader,Georgia,serif;fill:#131a21}
+</style>
+  <line x1="190" y1="92" x2="190" y2="380.0" class="art-rule" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M190 288.0 L300.0 334 L190 380.0 L80.0 334 Z" class="art-paper"/>
+  <path d="M190 288.0 L300.0 334 L190 380.0 L80.0 334 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="281.1" x2="250.5" y2="304.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="299.5" x2="228.5" y2="313.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="317.9" x2="241.7" y2="337.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="336.3" x2="224.1" y2="348.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="334" x2="322.0" y2="334" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="338.5" class="art-label" font-size="14">Fields and relationships</text>
+  <path d="M190 244.0 L300.0 290 L190 336.0 L80.0 290 Z" class="art-paper"/>
+  <path d="M190 244.0 L300.0 290 L190 336.0 L80.0 290 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="237.1" x2="250.5" y2="260.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="255.5" x2="228.5" y2="269.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="273.9" x2="241.7" y2="293.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="292.3" x2="224.1" y2="304.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="290" x2="322.0" y2="290" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="294.5" class="art-label" font-size="14">Defaults and validation</text>
+  <path d="M190 200.0 L300.0 246 L190 292.0 L80.0 246 Z" class="art-paper"/>
+  <path d="M190 200.0 L300.0 246 L190 292.0 L80.0 246 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="193.1" x2="250.5" y2="216.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="211.5" x2="228.5" y2="225.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="229.9" x2="241.7" y2="249.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="248.3" x2="224.1" y2="260.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="246" x2="322.0" y2="246" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="250.5" class="art-label" font-size="14">Events</text>
+  <path d="M190 156.0 L300.0 202 L190 248.0 L80.0 202 Z" class="art-paper"/>
+  <path d="M190 156.0 L300.0 202 L190 248.0 L80.0 202 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="149.1" x2="250.5" y2="172.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="167.5" x2="228.5" y2="181.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="185.9" x2="241.7" y2="205.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="204.3" x2="224.1" y2="216.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="202" x2="322.0" y2="202" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="206.5" class="art-label" font-size="14">Permissions</text>
+  <path d="M190 112.0 L300.0 158 L190 204.0 L80.0 158 Z" class="art-paper"/>
+  <path d="M190 112.0 L300.0 158 L190 204.0 L80.0 158 Z" class="art-accent-line" stroke-width="1" opacity="1"/>
+  <line x1="195.5" y1="105.1" x2="250.5" y2="128.1" stroke-width="3" stroke-linecap="round" class="art-accent" style="stroke:var(--accent, #0e6b60)"/>
+  <line x1="195.5" y1="123.5" x2="228.5" y2="137.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="158" x2="322.0" y2="158" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="162.5" class="art-label art-label-strong" font-size="14">Layout</text>
+  <rect x="132.5" y="18.5" width="115" height="69" rx="5" class="art-paper"/>
+  <rect x="132.5" y="18.5" width="115" height="69" rx="5" class="art-line-strong" stroke-width="1"/>
+  <line x1="132" y1="32" x2="248" y2="32" class="art-rule" stroke-width="1"/>
+  <line x1="162" y1="32" x2="162" y2="88" class="art-rule" stroke-width="1"/>
+  <rect x="138" y="23" width="24" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="138" y="40" width="18" height="3" rx="1.5" class="art-accent"/>
+  <rect x="138" y="50" width="18" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="138" y="60" width="18" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="168" y="39" width="28" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="202" y="39" width="36" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="168" y="50" width="22" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="50" width="28" height="3" rx="1.5" class="art-bar"/>
+  <rect x="168" y="61" width="28" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="61" width="20" height="3" rx="1.5" class="art-bar"/>
+  <rect x="168" y="72" width="22" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="72" width="36" height="3" rx="1.5" class="art-bar"/>
+  <line x1="306.0" y1="53.0" x2="322.0" y2="53.0" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="57.5" class="art-label art-label-strong" font-size="14">The application</text>
+  <text x="328.0" y="75.0" class="art-label" font-size="13">compiled from the design,</text>
+  <text x="328.0" y="91.0" class="art-label" font-size="13">live almost instantly</text>
+</svg>

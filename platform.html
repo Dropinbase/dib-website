@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How the platform works &mdash; Dropinbase</title>
+  <meta name="description" content="How Dropinbase turns an existing database into a production-ready application in seconds, and how people and AI read and change the same structured design through designers, Dropin Script and the MCP server.">
+  <link rel="canonical" href="https://dropinbase.com/platform.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dropinbase">
+  <meta property="og:title" content="How the platform works &mdash; Dropinbase">
+  <meta property="og:description" content="How Dropinbase turns an existing database into a production-ready application in seconds, and how people and AI read and change the same structured design through designers, Dropin Script and the MCP server.">
+  <meta property="og:url" content="https://dropinbase.com/platform.html">
+  <meta property="og:image" content="https://dropinbase.com/assets/og/dropinbase.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dropinbase: enterprise software, built with structure">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1418" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Schibsted+Grotesk:wght@400..600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>(function(){try{var t=localStorage.getItem('dropinbase-theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="7" class="mark-bg"/><rect x="8" y="9" width="16" height="3" rx="1.5" class="mark-row-accent"/><rect x="8" y="15" width="10" height="3" rx="1.5" class="mark-row"/><rect x="8" y="21" width="13" height="3" rx="1.5" class="mark-row"/></svg><span>Dropinbase</span></a>
+    <div class="nav-controls">
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="platform.html" aria-current="page">Platform</a></li>
+          <li><a href="proof.html">Proof</a></li>
+          <li><a href="security.html">Security &amp; AI</a></li>
+          <li><a href="company.html">Company</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle class="ring" cx="8" cy="8" r="6.5"/><path class="half" d="M8 1.5a6.5 6.5 0 0 1 0 13z"/></svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="section container" aria-labelledby="platform-title">
+    <div class="split">
+      <div>
+        <h1 id="platform-title">How the platform works</h1>
+      </div>
+      <div>
+        <p class="lead">An application on Dropinbase is a structured design, not a pile of code. The platform compiles that design into a production-ready application and keeps it secure, audited and testable, whoever or whatever wrote it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="flow-title" id="build">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="flow-title">From database to application in seconds</h2>
+        <p class="lead">Point Dropinbase at an existing relational database. It analyses the structure, fields, indexes and relationships and generates a production-ready application: menus, grids, forms and audit trails.</p>
+      </div>
+      <div class="flow">
+        <div class="flow-stage">
+          <svg class="art" viewBox="0 0 300 180" role="img" aria-labelledby="flow-database-title flow-database-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flow-database-title">An existing relational database</title>
+  <desc id="flow-database-desc">Three tables with columns, joined by relationship lines.</desc>
+  <rect x="18.5" y="22.5" width="107" height="70" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="18.5" y="22.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="18.5" y="30" width="107" height="7" class="art-bg"/>
+  <line x1="18" y1="37" x2="126" y2="37" class="art-rule" stroke-width="1"/>
+  <rect x="26" y="27" width="40" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="29" cy="44.5" r="1.5" class="art-accent"/>
+  <rect x="35" y="42" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="57.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="55" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="70.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="68" width="42" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="29" cy="83.5" r="1.5" class="art-bar-dark"/>
+  <rect x="35" y="81" width="49" height="5" rx="2.5" class="art-bar"/>
+  <rect x="176.5" y="36.5" width="107" height="57" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="176.5" y="36.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="176.5" y="44" width="107" height="7" class="art-bg"/>
+  <line x1="176" y1="51" x2="284" y2="51" class="art-rule" stroke-width="1"/>
+  <rect x="184" y="41" width="34" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="187" cy="58.5" r="1.5" class="art-accent"/>
+  <rect x="193" y="56" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="187" cy="71.5" r="1.5" class="art-bar-dark"/>
+  <rect x="193" y="69" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="187" cy="84.5" r="1.5" class="art-bar-dark"/>
+  <rect x="193" y="82" width="42" height="5" rx="2.5" class="art-bar"/>
+  <rect x="96.5" y="112.5" width="107" height="57" rx="4" class="art-line" stroke-width="1"/>
+  <rect x="96.5" y="112.5" width="107" height="14" rx="4" class="art-bg"/>
+  <rect x="96.5" y="120" width="107" height="7" class="art-bg"/>
+  <line x1="96" y1="127" x2="204" y2="127" class="art-rule" stroke-width="1"/>
+  <rect x="104" y="117" width="46" height="4" rx="2.0" class="art-bar-dark"/>
+  <circle cx="107" cy="134.5" r="1.5" class="art-accent"/>
+  <rect x="113" y="132" width="28" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="107" cy="147.5" r="1.5" class="art-bar-dark"/>
+  <rect x="113" y="145" width="35" height="5" rx="2.5" class="art-bar"/>
+  <circle cx="107" cy="160.5" r="1.5" class="art-bar-dark"/>
+  <rect x="113" y="158" width="42" height="5" rx="2.5" class="art-bar"/>
+  <path d="M126 40 C 150 40, 150 54, 176 54" class="art-line-strong" stroke-width="1"/>
+  <path d="M72 96 C 72 110, 86 128, 96 128" class="art-line-strong" stroke-width="1"/>
+  <path d="M230 95 C 230 112, 214 128, 204 128" class="art-line-strong" stroke-width="1"/>
+  <circle cx="126" cy="40" r="2.2" class="art-bar-dark"/>
+  <circle cx="72" cy="96" r="2.2" class="art-bar-dark"/>
+  <circle cx="230" cy="95" r="2.2" class="art-bar-dark"/>
+  <path d="M170 50 L176 54 L170 58" class="art-line-strong" stroke-width="1"/>
+  <path d="M102 124 L96 128 L102 132" class="art-line-strong" stroke-width="1"/>
+  <path d="M198 124 L204 128 L198 132" class="art-line-strong" stroke-width="1"/>
+</svg>
+
+          <h3>An existing database</h3>
+          <p>MySQL or MariaDB, PostgreSQL, SQL Server or SQLite. An application can use several databases of different types.</p>
+        </div>
+        <div class="flow-join" aria-hidden="true"><span>analysed in seconds</span></div>
+        <div class="flow-stage">
+          <svg class="art" viewBox="0 0 300 180" role="img" aria-labelledby="flow-design-title flow-design-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flow-design-title">A structured design</title>
+  <desc id="flow-design-desc">A sheet listing fields, events, permissions and layout as abstract rows.</desc>
+  <rect x="30.5" y="12.5" width="239" height="155" rx="6" class="art-line" stroke-width="1"/>
+  <text x="44" y="34" class="art-label art-label-strong">Design</text>
+  <line x1="31" y1="42" x2="269" y2="42" class="art-rule" stroke-width="1"/>
+  <text x="44" y="58" class="art-label">fields</text>
+  <rect x="44" y="66" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="78" y="66" width="60" height="5" rx="2.5" class="art-accent"/>
+  <rect x="44" y="79" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="78" y="79" width="44" height="5" rx="2.5" class="art-bar"/>
+  <text x="158" y="58" class="art-label">events</text>
+  <rect x="158" y="66" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="192" y="66" width="40" height="5" rx="2.5" class="art-bar"/>
+  <rect x="158" y="79" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="192" y="79" width="58" height="5" rx="2.5" class="art-bar"/>
+  <text x="44" y="112" class="art-label">permissions</text>
+  <rect x="44" y="120" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="78" y="120" width="52" height="5" rx="2.5" class="art-bar"/>
+  <rect x="44" y="133" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="78" y="133" width="36" height="5" rx="2.5" class="art-bar"/>
+  <text x="158" y="112" class="art-label">layout</text>
+  <rect x="158" y="120" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="192" y="120" width="64" height="5" rx="2.5" class="art-bar"/>
+  <rect x="158" y="133" width="26" height="5" rx="2.5" class="art-bar-dark"/>
+  <rect x="192" y="133" width="46" height="5" rx="2.5" class="art-bar"/>
+</svg>
+
+          <h3>A structured design</h3>
+          <p>Every page declared as fields, events, permissions, relationships, defaults, validation and layout. People and AI work on the same design.</p>
+        </div>
+        <div class="flow-join" aria-hidden="true"><span>compiled in the background</span></div>
+        <div class="flow-stage">
+          <svg class="art" viewBox="0 0 300 180" role="img" aria-labelledby="flow-application-title flow-application-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flow-application-title">A production-ready application</title>
+  <desc id="flow-application-desc">An application window with a menu, a data grid, a form and an audit trail.</desc>
+  <rect x="18.5" y="12.5" width="263" height="155" rx="6" class="art-line" stroke-width="1"/>
+  <rect x="30" y="22" width="44" height="4" rx="2.0" class="art-bar-dark"/>
+  <line x1="19" y1="34" x2="281" y2="34" class="art-rule" stroke-width="1"/>
+  <line x1="66" y1="34" x2="66" y2="167" class="art-rule" stroke-width="1"/>
+  <rect x="28" y="48" width="26" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="28" y="62" width="26" height="4" rx="2.0" class="art-accent"/>
+  <rect x="28" y="76" width="26" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="28" y="90" width="26" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="78" y="46" width="30" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="116" y="46" width="26" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="150" y="46" width="36" height="4" rx="2.0" class="art-bar-dark"/>
+  <line x1="76" y1="56" x2="194" y2="56" class="art-rule" stroke-width="1"/>
+  <rect x="78" y="63" width="26" height="4" rx="2.0" class="art-bar"/>
+  <rect x="116" y="63" width="22" height="4" rx="2.0" class="art-bar"/>
+  <rect x="150" y="63" width="34" height="4" rx="2.0" class="art-bar"/>
+  <rect x="78" y="76" width="20" height="4" rx="2.0" class="art-bar"/>
+  <rect x="116" y="76" width="28" height="4" rx="2.0" class="art-bar"/>
+  <rect x="150" y="76" width="26" height="4" rx="2.0" class="art-bar"/>
+  <rect x="78" y="89" width="26" height="4" rx="2.0" class="art-bar"/>
+  <rect x="116" y="89" width="22" height="4" rx="2.0" class="art-bar"/>
+  <rect x="150" y="89" width="18" height="4" rx="2.0" class="art-bar"/>
+  <rect x="78" y="102" width="20" height="4" rx="2.0" class="art-bar"/>
+  <rect x="116" y="102" width="28" height="4" rx="2.0" class="art-bar"/>
+  <rect x="150" y="102" width="34" height="4" rx="2.0" class="art-bar"/>
+  <rect x="206" y="48" width="24" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="206.5" y="55.5" width="64" height="12" rx="2" class="art-line" stroke-width="1"/>
+  <rect x="206" y="76" width="30" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="206.5" y="83.5" width="64" height="12" rx="2" class="art-line" stroke-width="1"/>
+  <rect x="206" y="104" width="36" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="206.5" y="111.5" width="64" height="12" rx="2" class="art-line" stroke-width="1"/>
+  <rect x="206" y="128" width="30" height="12" rx="2" class="art-ink"/>
+  <line x1="66" y1="146" x2="281" y2="146" class="art-rule" stroke-width="1"/>
+  <rect x="78" y="154" width="18" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="102" y="154" width="26" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="134" y="154" width="20" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="160" y="154" width="16" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="182" y="154" width="22" height="4" rx="2.0" class="art-bar-dark"/>
+</svg>
+
+          <h3>A production-ready application</h3>
+          <p>Menus, grids, forms and audit trails, live almost instantly after each design change, with security and testing provided by the platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" aria-labelledby="model-title">
+    <div class="split split-figure">
+      <div class="section-head">
+        <h2 id="model-title">The design model</h2>
+        <p class="lead">Because the design is data rather than code, it can be read and changed by people and by AI, and the platform can enforce what the code never has to.</p>
+      </div>
+      <figure class="model-figure">
+        <svg class="art" viewBox="0 0 500 392" role="img" aria-labelledby="design-model-title design-model-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="design-model-title">The design model: five layers resolving into an application</title>
+  <desc id="design-model-desc">Five stacked planes labelled fields and relationships, defaults and validation, events, permissions and layout, with a small application window above them.</desc>
+  <line x1="190" y1="92" x2="190" y2="380.0" class="art-rule" stroke-width="1" stroke-dasharray="2 4"/>
+  <path d="M190 288.0 L300.0 334 L190 380.0 L80.0 334 Z" class="art-paper"/>
+  <path d="M190 288.0 L300.0 334 L190 380.0 L80.0 334 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="281.1" x2="250.5" y2="304.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="299.5" x2="228.5" y2="313.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="317.9" x2="241.7" y2="337.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="336.3" x2="224.1" y2="348.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="334" x2="322.0" y2="334" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="338.5" class="art-label" font-size="14">Fields and relationships</text>
+  <path d="M190 244.0 L300.0 290 L190 336.0 L80.0 290 Z" class="art-paper"/>
+  <path d="M190 244.0 L300.0 290 L190 336.0 L80.0 290 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="237.1" x2="250.5" y2="260.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="255.5" x2="228.5" y2="269.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="273.9" x2="241.7" y2="293.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="292.3" x2="224.1" y2="304.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="290" x2="322.0" y2="290" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="294.5" class="art-label" font-size="14">Defaults and validation</text>
+  <path d="M190 200.0 L300.0 246 L190 292.0 L80.0 246 Z" class="art-paper"/>
+  <path d="M190 200.0 L300.0 246 L190 292.0 L80.0 246 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="193.1" x2="250.5" y2="216.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="211.5" x2="228.5" y2="225.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="229.9" x2="241.7" y2="249.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="248.3" x2="224.1" y2="260.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="246" x2="322.0" y2="246" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="250.5" class="art-label" font-size="14">Events</text>
+  <path d="M190 156.0 L300.0 202 L190 248.0 L80.0 202 Z" class="art-paper"/>
+  <path d="M190 156.0 L300.0 202 L190 248.0 L80.0 202 Z" class="art-line-strong" stroke-width="1" opacity="0.9"/>
+  <line x1="195.5" y1="149.1" x2="250.5" y2="172.1" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="167.5" x2="228.5" y2="181.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="185.9" x2="241.7" y2="205.2" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="195.5" y1="204.3" x2="224.1" y2="216.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="202" x2="322.0" y2="202" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="206.5" class="art-label" font-size="14">Permissions</text>
+  <path d="M190 112.0 L300.0 158 L190 204.0 L80.0 158 Z" class="art-paper"/>
+  <path d="M190 112.0 L300.0 158 L190 204.0 L80.0 158 Z" class="art-accent-line" stroke-width="1" opacity="1"/>
+  <line x1="195.5" y1="105.1" x2="250.5" y2="128.1" stroke-width="3" stroke-linecap="round" class="art-accent" style="stroke:var(--accent, #0e6b60)"/>
+  <line x1="195.5" y1="123.5" x2="228.5" y2="137.3" stroke-width="3" stroke-linecap="round" class="art-bar-dark" style="stroke:var(--ink-3, #66707b)"/>
+  <line x1="306.0" y1="158" x2="322.0" y2="158" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="162.5" class="art-label art-label-strong" font-size="14">Layout</text>
+  <rect x="132.5" y="18.5" width="115" height="69" rx="5" class="art-paper"/>
+  <rect x="132.5" y="18.5" width="115" height="69" rx="5" class="art-line-strong" stroke-width="1"/>
+  <line x1="132" y1="32" x2="248" y2="32" class="art-rule" stroke-width="1"/>
+  <line x1="162" y1="32" x2="162" y2="88" class="art-rule" stroke-width="1"/>
+  <rect x="138" y="23" width="24" height="4" rx="2.0" class="art-bar-dark"/>
+  <rect x="138" y="40" width="18" height="3" rx="1.5" class="art-accent"/>
+  <rect x="138" y="50" width="18" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="138" y="60" width="18" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="168" y="39" width="28" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="202" y="39" width="36" height="3" rx="1.5" class="art-bar-dark"/>
+  <rect x="168" y="50" width="22" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="50" width="28" height="3" rx="1.5" class="art-bar"/>
+  <rect x="168" y="61" width="28" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="61" width="20" height="3" rx="1.5" class="art-bar"/>
+  <rect x="168" y="72" width="22" height="3" rx="1.5" class="art-bar"/>
+  <rect x="202" y="72" width="36" height="3" rx="1.5" class="art-bar"/>
+  <line x1="306.0" y1="53.0" x2="322.0" y2="53.0" class="art-rule" stroke-width="1"/>
+  <text x="328.0" y="57.5" class="art-label art-label-strong" font-size="14">The application</text>
+  <text x="328.0" y="75.0" class="art-label" font-size="13">compiled from the design,</text>
+  <text x="328.0" y="91.0" class="art-label" font-size="13">live almost instantly</text>
+</svg>
+
+        <figcaption class="caption">The layers of a declared page. People read and change them in the designers; AI reads and writes them through Dropin Script and the MCP server. The platform compiles the result.</figcaption>
+      </figure>
+      <div class="prose">
+        <h3>Drag-and-drop designers</h3>
+        <p>People build and change pages visually. A non-programmer can see exactly what an AI agent built, and change it.</p>
+        <h3>Dropin Script</h3>
+        <p>A concise declarative language through which AI generates, exports and shares pages and whole applications.</p>
+        <h3>The Dropinbase MCP server</h3>
+        <p>Through the MCP server, AI models manage every aspect of the system. An AI agent can build production-ready pages and whole applications, and every AI action is logged.</p>
+        <h3>Components and stores</h3>
+        <p>Reusable components and modules, from a single input to the Kanban board, so that an improvement propagates across a whole project. Global and private stores share pages, modules and applications, keyed by globally unique design IDs.</p>
+        <h3>An audit trail of design changes</h3>
+        <p>Who changed what, when, and the old and new value. Developers work locally and synchronise, or together on one server, and design changes are compiled in the background and live almost instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="spec-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="spec-title">What the platform provides</h2>
+      </div>
+      <div class="spec">
+        <div class="spec-row" id="build-spec">
+          <div><h3>Build</h3><p class="spec-sub">From database to application</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Database analysis.</strong> Structure, fields, indexes and relationships read from an existing relational database.</li>
+              <li><strong>Generated application.</strong> Menus, grids, forms and audit trails, production-ready in seconds.</li>
+              <li><strong>Drag-and-drop designers</strong> for pages, with every declaration visible.</li>
+              <li><strong>Dropin Script.</strong> A concise declarative language for AI to generate, export and share pages and whole applications.</li>
+              <li><strong>MCP server.</strong> AI models manage every aspect of the system.</li>
+              <li><strong>Background compilation.</strong> Design changes live almost instantly.</li>
+              <li><strong>Team workflow.</strong> Developers work locally and synchronise, or together on one server.</li>
+              <li><strong>Design audit trail.</strong> Who, what, when, old and new value.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-row" id="run">
+          <div><h3>Run</h3><p class="spec-sub">Stack and tenancy</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Angular and PHP</strong>, current versions, both open source.</li>
+              <li><strong>Databases.</strong> MySQL and MariaDB, PostgreSQL, SQL Server and SQLite; an application can use several databases of different types.</li>
+              <li><strong>Many applications on one instance.</strong> A single Dropinbase instance hosts many applications.</li>
+              <li><strong>Multi-tenant applications.</strong> Each company sees only its own data.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-row" id="secure">
+          <div><h3>Secure</h3><p class="spec-sub">Secure by default</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Opt-out, per feature.</strong> Everything is protected unless a developer deliberately opens it, as with public pages and events.</li>
+              <li><strong>Dropinbase Authenticator.</strong> Username and password; single sign-on with SAML, Microsoft Entra and Google; two-factor authentication with Entra, Google, Google Authenticator and email PIN.</li>
+              <li><strong>Users, roles and permissions</strong> covering pages, records, fields and items, events, design and bug recording.</li>
+              <li><strong>Independent testing.</strong> Penetration tests commissioned by clients; the most recent returned no material findings. <a href="security.html">Security and AI</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-row" id="operate">
+          <div><h3>Operate</h3><p class="spec-sub">Audit, logs, boards and tests</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Audit trails</strong> on data and on design.</li>
+              <li><strong>Logs.</strong> Activity, SQL, error, event and security logs.</li>
+              <li><strong>Kanban boards</strong>, integrated, with a task feeder.</li>
+              <li><strong>Bug recorder.</strong> Captures the environment, inputs and screenshots straight into the board.</li>
+              <li><strong>Unit tests</strong> by simulated users with different permissions, recorded replays, and layout and configuration checks.</li>
+              <li><strong>AI-generated tests</strong> on request.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-row" id="learn">
+          <div><h3>Learn</h3><p class="spec-sub">Derived from the application's structure</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Narrated, click-aware walkthroughs</strong> of the application.</li>
+              <li><strong>Narrated videos.</strong></li>
+              <li><strong>Documentation</strong>, field hints and tooltips.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-row" id="scale">
+          <div><h3>Scale</h3><p class="spec-sub">Reuse and propagation</p></div>
+          <div class="spec-body">
+            <ul>
+              <li><strong>Reusable components and modules</strong>, from a single input to the Kanban board.</li>
+              <li><strong>Propagation.</strong> An improvement propagates across a whole project.</li>
+              <li><strong>Global and private stores</strong> for sharing pages, modules and applications, keyed by globally unique design IDs.</li>
+              <li><strong>Angular Material themes</strong> per tenant or per user.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="7" class="mark-bg"/><rect x="8" y="9" width="16" height="3" rx="1.5" class="mark-row-accent"/><rect x="8" y="15" width="10" height="3" rx="1.5" class="mark-row"/><rect x="8" y="21" width="13" height="3" rx="1.5" class="mark-row"/></svg><span>Dropinbase</span></a>
+        <p>An enterprise-grade platform for ERP-style, administrative and compliance applications. In private production since 2015. Public release planned for 2027. Early access by invitation.</p>
+      </div>
+      <div>
+        <ul>
+          <li><a href="platform.html">Platform</a></li>
+          <li><a href="proof.html">Proof</a></li>
+          <li><a href="security.html">Security &amp; AI</a></li>
+          <li><a href="company.html">Company</a></li>
+          <li><a href="contact.html">Contact and early access</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <li><a href="mailto:info@dropinbase.com">info@dropinbase.com</a></li>
+          <li>South Africa</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p>&copy; 2026 Dropinbase (Pty) Ltd, South Africa.</p>
+    </div>
+  </div>
+</footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
